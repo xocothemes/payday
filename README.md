@@ -42,7 +42,7 @@ Payday is a free Astro theme for SaaS and product sites. Its demo is a global pa
 
 ## Requirements
 
-- Node.js `22.12.0` or newer
+- Node.js `22.23.4` or newer
 - npm
 
 ## Getting Started

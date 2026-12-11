@@ -2,7 +2,7 @@
   "name": "payday-astro-theme",
   "description": "A free Astro theme for SaaS and product sites: a long landing page with a photo hero, product UI built in HTML and CSS, pricing and an FAQ, plus about and contact pages.",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Andrei Alba",
   "license": "MIT",
   "private": true,
@@ -24,7 +24,7 @@
     "url": "https://github.com/xocothemes/payday.git"
   },
   "engines": {
-    "node": ">=22.12.0"
+    "node": ">=22.23.4"
   },
   "scripts": {
     "dev": "astro dev",
@@ -40,17 +40,17 @@
     "yaml": "^2.8.3"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.4.1",
-    "sharp": "^0.35.5",
+    "@astrojs/sitemap": "^3.7.7",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.0",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.11",
-    "@types/node": "^24.19.2",
-    "prettier": "^3.9.10",
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^24.19.5",
+    "prettier": "^3.10.2",
     "typescript": "^5.9.3",
-    "vite": "^8.3.5"
+    "vite": "^8.4.2"
   }
 }
